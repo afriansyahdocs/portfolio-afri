@@ -1,0 +1,42 @@
+export const projects = [
+  {
+    id: 1,
+    title: 'Perpustakaan',
+    desc: 'Sistem manajemen perpustakaan digital untuk peminjaman buku, pengembalian, dan pengelolaan data anggota.',
+    image: '/img/portfolio/1.png',
+    link: '',
+    tech: ['PHP', 'MySQL', 'Bootstrap'],
+  },
+  {
+    id: 2,
+    title: 'Notes App',
+    desc: 'Aplikasi pencatatan sederhana untuk membuat, mengedit, dan menghapus catatan pribadi secara praktis.',
+    image: '/img/portfolio/notes.png',
+    link: '',
+    tech: ['JavaScript', 'HTML', 'CSS'],
+  },
+  {
+    id: 3,
+    title: 'Quiz App',
+    desc: 'Aplikasi kuis interaktif dengan fitur soal pilihan ganda, penilaian otomatis, dan tampilan hasil akhir.',
+    image: '/img/portfolio/quiz.png',
+    link: '',
+    tech: ['JavaScript', 'HTML', 'CSS'],
+  },
+  {
+    id: 4,
+    title: 'Todo List App',
+    desc: 'Aplikasi manajemen tugas harian untuk menambah, menyelesaikan, dan menghapus daftar pekerjaan.',
+    image: '/img/portfolio/todo.png',
+    link: '',
+    tech: ['JavaScript', 'HTML', 'CSS'],
+  },
+  {
+    id: 5,
+    title: 'Typing Speed App',
+    desc: 'Aplikasi pengukur kecepatan mengetik dengan perhitungan WPM dan tingkat akurasi secara real-time.',
+    image: '/img/portfolio/typing.png',
+    link: '',
+    tech: ['JavaScript', 'HTML', 'CSS'],
+  },
+];
