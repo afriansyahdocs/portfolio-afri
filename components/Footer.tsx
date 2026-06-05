@@ -39,7 +39,7 @@ export default function Footer() {
             <h4 className="text-white font-semibold mb-4 tracking-wide uppercase text-xs">Kontak</h4>
             <ul className="space-y-2 text-sm text-gray-500 mb-4">
               <li>afriansyah1109@gmail.com</li>
-              <li>+6285861564130</li>
+              <li>+62858615641300</li>
               <li>Karanganyar, Jawa Tengah</li>
             </ul>
             {/* Sosmed */}
