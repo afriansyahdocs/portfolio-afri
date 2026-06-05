@@ -3,7 +3,7 @@ export const projects = [
     id: 1,
     title: 'Perpustakaan',
     desc: 'Sistem manajemen perpustakaan digital untuk peminjaman buku, pengembalian, dan pengelolaan data anggota.',
-    image: '/img/portfolio/1.png',
+    image: '/img/portfolio/perpustakaan.png',
     link: '',
     tech: ['PHP', 'MySQL', 'Bootstrap'],
   },

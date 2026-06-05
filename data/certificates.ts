@@ -6,6 +6,7 @@ export const certificates = [
     date: 'Januari 2024',
     image: '/img/certificates/1.png',
     link: '',
+    type: 'image', // ← tambah ini
   },
   {
     id: 2,
@@ -14,14 +15,42 @@ export const certificates = [
     date: 'Maret 2024',
     image: '/img/certificates/2.png',
     link: '',
+    type: 'image',
   },
   {
     id: 3,
+    title: 'Belajar Back-End Pemula dengan JavaScript',
+    issuer: 'Dicoding',
+    date: 'Maret 2024',
+    image: '/img/certificates/3.jpg',
+    link: '',
+    type: 'image',
+  },
+  {
+    id: 4,
     title: 'Belajar Membuat Aplikasi Back-End untuk Pemula',
     issuer: 'Dicoding',
     date: 'Juni 2024',
-    image: '/img/certificates/3.png',
+    image: '/img/certificates/4.pdf',
     link: '',
+    type: 'pdf',
   },
-  // Tambah sertifikat lain di sini
+  {
+    id: 5,
+    title: 'Belajar Membuat Aplikasi Back-End untuk Pemula',
+    issuer: 'Dicoding',
+    date: 'Juni 2024',
+    image: '/img/certificates/5.pdf',
+    link: '',
+    type: 'pdf',
+  },
+  {
+    id: 6,
+    title: 'Belajar Membuat Aplikasi Back-End untuk Pemula',
+    issuer: 'Dicoding',
+    date: 'Juni 2024',
+    image: '/img/certificates/6.pdf',
+    link: '',
+    type: 'pdf',
+  },
 ];
