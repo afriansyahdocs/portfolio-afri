@@ -6,7 +6,7 @@ export const certificates = [
     date: 'Januari 2024',
     image: '/img/certificates/1.png',
     link: '',
-    type: 'image', // ← tambah ini
+    type: 'image' as const,
   },
   {
     id: 2,
@@ -15,7 +15,7 @@ export const certificates = [
     date: 'Maret 2024',
     image: '/img/certificates/2.png',
     link: '',
-    type: 'image',
+    type: 'image' as const,
   },
   {
     id: 3,
@@ -24,7 +24,7 @@ export const certificates = [
     date: 'Maret 2024',
     image: '/img/certificates/3.jpg',
     link: '',
-    type: 'image',
+    type: 'image' as const,
   },
   {
     id: 4,
@@ -33,7 +33,7 @@ export const certificates = [
     date: 'Juni 2024',
     image: '/img/certificates/4.pdf',
     link: '',
-    type: 'pdf',
+    type: 'pdf' as const,
   },
   {
     id: 5,
@@ -42,7 +42,7 @@ export const certificates = [
     date: 'Juni 2024',
     image: '/img/certificates/5.pdf',
     link: '',
-    type: 'pdf',
+    type: 'pdf' as const,
   },
   {
     id: 6,
@@ -51,6 +51,6 @@ export const certificates = [
     date: 'Juni 2024',
     image: '/img/certificates/6.pdf',
     link: '',
-    type: 'pdf',
+    type: 'pdf' as const,
   },
 ];
